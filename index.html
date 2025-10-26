@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Voices Matter</title>
+  <meta name="description" content="Your Voices Matter: Share your opinions and read local stories from the Lake District and across the UK." />
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      color: #222;
+    }
+    header {
+      background-color: #004aad;
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    nav {
+      background-color: #e9ecef;
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: #004aad;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00357d;
+      text-decoration: underline;
+    }
+    main {
+      max-width: 900px;
+      margin: 2rem auto;
+      background-color: white;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+    h1, h2, h3 {
+      color: #004aad;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    input, textarea {
+      padding: 0.75rem;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+    button {
+      background-color: #004aad;
+      color: white;
+      border: none;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background-color: #00357d;
+    }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: #555;
+      background-color: #e9ecef;
+      margin-top: 2rem;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Voices Matter</h1>
+    <p>Where local stories meet real opinions</p>
+  </header>  
+
+  <nav>
+    <a href="#news">News</a>
+    <a href="#submit">Submit Your View</a>
+  </nav>  
+
+  <main>
+    <section id="news">
+      <h2>Flags Around the UK and Lake District Spark Conversation</h2>
+      <p><strong>Your Voices Matter</strong> has received messages from residents across the Lake District noting the appearance of flags on streetlights and buildings. Some view the displays as symbols of pride and unity, while others question whether they belong on public property. The discussion highlights ongoing tensions between personal expression and community representation.</p>
+      <p>Local authorities have been contacted for comment. We’ll update this story as more perspectives are shared.</p>
+    </section>
+
+    <section id="submit">
+      <h2>Submit Your View</h2>
+      <p>We’d love to hear your perspective. Fill out the form below to share your thoughts on this or any other local issue.</p>
+
+      <!-- Working Netlify Form -->
+      <form name="contact" method="POST" data-netlify="true" action="/thank-you.html">
+        <input type="hidden" name="form-name" value="contact" />
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>  
+
+  <footer>
+    <p>&copy; 2025 Your Voices Matter | Built for open discussion and local connection.</p>
+  </footer>
+</body>
+</html>
